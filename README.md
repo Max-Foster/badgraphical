@@ -1,3 +1,4 @@
-This is the official webpage for BadGraphical.
-Copyright (c) 2026 BadGraphical.
-Last updated on Sep 19, 2026.
+This is the official webpage for BadGraphical Entertainment.
+
+Copyright (c) 2026 BadGraphical Entertainment. All rights reserved.
+Last updated on Nov 28, 2026.
